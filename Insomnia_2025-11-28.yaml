@@ -1,0 +1,296 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1756466412337
+  modified: 1756466412337
+  description: ""
+collection:
+  - name: Biblioteca
+    meta:
+      id: fld_ae35d036d77145569b3d51171d5384a7
+      created: 1756466494201
+      modified: 1756492090106
+      sortKey: -1756466494201
+      description: ""
+    children:
+      - name: Usuarios
+        meta:
+          id: fld_fa92aad2b4014f80ac02bef6a02f3c0e
+          created: 1756466543858
+          modified: 1756492084108
+          sortKey: -1756466543858
+          description: ""
+      - name: Livros
+        meta:
+          id: fld_b89e5558e24942c4a21a378b24c4c362
+          created: 1756477099503
+          modified: 1756492078876
+          sortKey: -1756477099503
+          description: ""
+  - name: Locadora
+    meta:
+      id: fld_9a38fba1ab724ae7983b3809242742da
+      created: 1758893364296
+      modified: 1758893364296
+      sortKey: -1758893364296
+      description: ""
+  - name: Bibliotech
+    meta:
+      id: fld_14111d428cbe4a61bcab8804d5353411
+      created: 1759863455034
+      modified: 1759865834899
+      sortKey: -1759863455034
+      description: ""
+  - name: Teste
+    meta:
+      id: fld_03fa667f3ea742b0a7707b8412df50ab
+      created: 1760703444278
+      modified: 1760703444278
+      sortKey: -1760703444278
+      description: ""
+  - name: Vida+
+    meta:
+      id: fld_828c9211f6b44304bff9f1221ffdcbd5
+      created: 1761913292345
+      modified: 1761913292345
+      sortKey: -1761913292345
+      description: ""
+    children:
+      - url: http://localhost:3000/medicos
+        name: Listar Medicos
+        meta:
+          id: req_6195e01c96434c928aad9201954677e3
+          created: 1761915680163
+          modified: 1764340051855
+          isPrivate: false
+          description: ""
+          sortKey: -1761915680163
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/pacientes
+        name: Listar Pacientes
+        meta:
+          id: req_244cb96999ae4afe9973f2b39bdeccfb
+          created: 1761915758312
+          modified: 1764340055681
+          isPrivate: false
+          description: ""
+          sortKey: -1761483592538
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/consultas
+        name: Listar Consultas
+        meta:
+          id: req_6172dea8ab1e43a99420df855d62dcf9
+          created: 1761915777094
+          modified: 1764340060658
+          isPrivate: false
+          description: ""
+          sortKey: -1761267548725.5
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/pacientes
+        name: Cadastrar Paciente
+        meta:
+          id: req_0fb0228eb6e24bbdacdcb0deb47c0e06
+          created: 1761918110993
+          modified: 1764340037154
+          isPrivate: false
+          description: ""
+          sortKey: -1761918110993
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"id": 7,
+            	"nome":"Fulano Silva",
+            	"telefone":"(11) 997654370"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/medicos
+        name: Cadastrar Medico
+        meta:
+          id: req_195607ff8ba54356b81976cf49d0ec9c
+          created: 1762516129149
+          modified: 1764340043596
+          isPrivate: false
+          description: ""
+          sortKey: -1761916895578
+        method: POST
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/consultas
+        name: Cadastrar Consulta
+        meta:
+          id: req_7e3b7993fc8849339710dffb1a8bb7fc
+          created: 1762516171231
+          modified: 1764340041169
+          isPrivate: false
+          description: ""
+          sortKey: -1761917503285.5
+        method: POST
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/medicos
+        name: Buscar Medico
+        meta:
+          id: req_9bc0cd1a72db40d6bb7c12c2aeef303f
+          created: 1762516217641
+          modified: 1764340019154
+          isPrivate: false
+          description: ""
+          sortKey: -1762516217641
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/pacientes
+        name: Buscar Paciente
+        meta:
+          id: req_48d3edbde79f4c05be5731ccf7ff51b9
+          created: 1762516262138
+          modified: 1764340029480
+          isPrivate: false
+          description: ""
+          sortKey: -1762217164317
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/consultas
+        name: Buscar Consulta
+        meta:
+          id: req_906afb93863c49bda1a9136ce79988bd
+          created: 1762516276926
+          modified: 1764340024728
+          isPrivate: false
+          description: ""
+          sortKey: -1762366690979
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Pizzaria
+    meta:
+      id: fld_5392c3e304054ecf9684bc0b8e446ab8
+      created: 1763125297472
+      modified: 1763125297472
+      sortKey: -1763125297472
+      description: ""
+  - name: Equipamentos
+    meta:
+      id: fld_a84fd2de376c48cc847b6e657a3f1419
+      created: 1764335816538
+      modified: 1764335828797
+      sortKey: -1764335816538
+      description: ""
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466420038
+    modified: 1756466420038
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466419878
+    modified: 1756466419878
+    isPrivate: false
